@@ -1,0 +1,36 @@
+*{
+    font-family: system-ui;
+
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.con{
+    background: linear-gradient(-135deg,pink,red);
+    border-radius: 20px;
+    text-align: center;
+    padding: 0.25rem;
+    width: 700px;
+}
+.sub-con{
+    text-align: center;
+    padding: 0.5rem;
+}
+.setup , .delivery{
+    height: 50px;
+}
+button{
+    width: 100px;
+    height: 25px;
+    margin: 0.5rem;
+    transition: 0.6s;
+    border: none;
+    border-radius: 10px;
+}
+button:hover{
+    background-color: skyblue;
+    color: white;
+}
